@@ -1,0 +1,17 @@
+{
+  "name": "gaoqian-calculator-backend",
+  "version": "1.0.0",
+  "description": "搞钱计算器 - 副业收入计算API服务",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["calculator", "side-hustle", "income"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
